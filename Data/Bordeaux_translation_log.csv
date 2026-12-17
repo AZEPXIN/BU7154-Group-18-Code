@@ -1,0 +1,10 @@
+Tool,"Claude (Anthropic), used via claude.ai chat"
+Model,Claude Sonnet 5.5 (claude-sonnet-5-5)
+Method,"Comments exported from Colab as CSV, uploaded to the chat and translated to English in batches of 100; each translation was matched back by row position (review ids are not unique)"
+Date,2026-11-16
+City,Bordeaux
+Seed,BU715418
+"Population (non-English, non-empty reviews)","approx. 789,000"
+Random sample drawn,2000
+Comments translated,2000
+Note,"All 2,000 sampled non-English comments were translated. Comments already containing some English were left as is in those parts; a few very short or truncated comments (e.g. '.', 'J') are unchanged; some language tags from the detector are wrong (e.g. 'af', 'cy' on French text), which does not affect the translation."

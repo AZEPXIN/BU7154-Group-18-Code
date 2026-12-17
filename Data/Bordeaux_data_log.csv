@@ -1,0 +1,8 @@
+City,Bordeaux
+Snapshot date (InsideAirbnb),2026-09-17
+Download date,2026-10-29
+Seed,BU715418
+listings.csv.gz raw rows,"12,063"
+reviews.csv.gz raw rows,"516,990"
+Listings after sampling,"12,063"
+Reviews after sampling,"516,990"
